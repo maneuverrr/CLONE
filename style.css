@@ -14,10 +14,16 @@ html,body{
     
 }
 
+#fakeheader{
+    height:10%;
+    width:100%;
+    background-color:red;
+}
+
 #header{
     height:10%;
     width: 100%;
-    background-color: aliceblue;
+    background-color: violet;
     position:fixed;
 }
 
