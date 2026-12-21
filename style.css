@@ -1,0 +1,35 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+
+html,body{
+    height:100%;
+    width:100%
+}
+
+#main{
+    height:100%;
+    width:100%;
+    
+}
+
+#header{
+    height:10%;
+    width: 100%;
+    background-color: aliceblue;
+    position:fixed;
+}
+
+#page1{
+    height:90%;
+    width:100%;
+    background-color: beige;
+
+}
+
+#page2{
+    height: 90%;
+    width: 100;
+    background-color: aquamarine;
+}
