@@ -1,6 +1,8 @@
 *{
     margin:0%;
     padding:0%;
+    box-sizing:border-box;
+    font-family: 'Gill Sans';
 }
 
 html,body{
@@ -15,16 +17,19 @@ html,body{
 }
 
 #fakeheader{
-    height:10%;
-    width:100%;
-    background-color:red;
 }
 
 #header{
     height:10%;
     width: 100%;
-    background-color: violet;
     position:fixed;
+    display:flex;
+    align-items: center;
+}
+
+.main{
+    color: navy;
+    margin: 10px;
 }
 
 #page1{
